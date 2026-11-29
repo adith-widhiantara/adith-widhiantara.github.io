@@ -6,7 +6,8 @@
     "linkedin": "https://linkedin.com/in/aditya-s-widhiantara",
     "github": "https://github.com/adith-widhiantara"
   },
-  "objective": "Software Engineer and Open-Source Creator with deep expertise in architecting high-performance enterprise systems. Proven track record in optimizing high-concurrency platforms using proprietary frameworks, asynchronous patterns, and strict coding standards to deliver reliable mission-critical solutions. Passionate about engineering excellence, mentoring teams to reduce technical debt, and driving innovation through scalable software architecture that supports sustained business growth.",
+  "brandTitle": "AI Orchestrator",
+  "objective": "Software Engineer and AI Orchestrator who directs AI coding agents and automated workflows to ship enterprise systems faster without lowering engineering standards. Deep expertise in architecting high-concurrency platforms with asynchronous patterns, strict typing, and review-driven coding standards. Open-Source Creator passionate about engineering excellence, mentoring teams to reduce technical debt, and turning AI into a reliable part of the delivery pipeline.",
   "experiences": [
     {
       "id": "exp-001",
@@ -18,6 +19,9 @@
         "current": true
       },
       "highlights": [
+        "Orchestrated AI coding agents (Claude Code with MCP, subagents, and shared skills/rules) to automate MR fixes, data crawlers, Jira dashboards, and automated testing, keeping logic, curation, and final decisions under human review",
+        "Shifted from serial to parallel delivery: dispatch an AI agent per ticket or review feedback and rotate between them while each processes, so several tickets progress at the same time instead of one finishing before the next starts",
+        "Led an open discussion session for Informatics Engineering students of UISI at SEVIMA on engineering in the AI era, framing the engineer's role as an AI Orchestrator who keeps logic, curation, and final decisions human-owned",
         "Architected high-performance systems using proprietary framework and Memcached",
         "Decoupled background processes via RabbitMQ to optimize performance",
         "Developed robust, strictly typed REST APIs adhering to SOLID principles to ensure reliable and seamless system integration"
@@ -334,7 +338,7 @@
       "Time Management & Prioritization",
       "Adaptability & Continuous Learning"
     ],
-    "aiIntegrationSkills": ["Claude Code"],
+    "aiIntegrationSkills": ["Claude Code", "MCP (Model Context Protocol)", "Subagents", "Skills & Rules", "AI-assisted Testing", "Context Engineering"],
     "collaborationTools": ["Notion", "Google Workspace"],
     "languages": [
       { "name": "Indonesia", "level": "Native" },
@@ -382,6 +386,13 @@
     }
   ],
   "projects": [
+    {
+      "id": "proj-014",
+      "name": "Jira QA Bounce Dashboard",
+      "company": "PT Sentra Vidya Utama",
+      "description": "Built a dashboard that surfaces tickets bouncing between programmers and QA (In Progress, Testing QA, Feedback QA). Pulled full status history from the Jira API as a proof of concept, then delivered the dashboard in two days with Metabase so the PM can explore bounce patterns and visualizations on their own.",
+      "techStack": ["Jira API", "Metabase"]
+    },
     {
       "id": "proj-001",
       "name": "SiakadCloud Product",

@@ -8,15 +8,16 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 
 const SITE_URL = 'https://adith-widhiantara.github.io'
 const NAME = 'Aditya Saktyawan Widhiantara'
-const TITLE = `${NAME} — Software Engineer`
+const TITLE = `${NAME} — Software Engineer & AI Orchestrator`
 const DESCRIPTION =
-  'Software Engineer and Open-Source Creator with deep expertise in architecting high-performance enterprise systems. Specializing in PHP, Laravel, Java, and scalable backend architecture.'
+  'Software Engineer and AI Orchestrator who directs AI coding agents to ship enterprise systems faster. Open-Source Creator specializing in PHP, Laravel, Java, and scalable backend architecture.'
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
     'Software Engineer',
+    'AI Orchestrator',
     'Backend Developer',
     'Full Stack Developer',
     'PHP',
