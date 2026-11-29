@@ -90,6 +90,7 @@ export interface Personal {
 
 export interface CVData {
   personal: Personal
+  brandTitle: string
   objective: string
   experiences: Experience[]
   education: Education[]

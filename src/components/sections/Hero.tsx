@@ -4,7 +4,7 @@ import { Linkedin, Mail, MessageCircle, Download } from 'lucide-react'
 import { motion, useReducedMotion } from 'framer-motion'
 import cvData from '@/data/cv-data.json'
 
-const TITLES = [...new Set(cvData.experiences.map((e) => e.title))]
+const TITLES = [cvData.brandTitle, ...new Set(cvData.experiences.map((e) => e.title))]
 
 function firstTwoSentences(text: string): string {
   const matches = text.match(/[^.!?]+[.!?]+/g) ?? []
